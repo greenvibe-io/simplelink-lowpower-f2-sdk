@@ -64,6 +64,7 @@
 
         .section .text.ti_sysbios_family_arm_m3_Hwi_dispatch
         .thumb_func
+        .type ti_sysbios_family_m3_Hwi_dispatch, %function
 ti_sysbios_family_arm_m3_Hwi_dispatch:
 
 @
